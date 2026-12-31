@@ -1,0 +1,116 @@
+# Copyright (C) 2026 IberiaTools
+# This file is distributed under the GPL-2.0-or-later license.
+msgid ""
+msgstr ""
+"Project-Id-Version: ISDOC WooCommerce 0.1.0\n"
+"Report-Msgid-Bugs-To: https://github.com/IberiaTools/isdoc-woocommerce/issues\n"
+"POT-Creation-Date: 2026-12-31 10:42+0000\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Domain: isdoc-woocommerce\n"
+
+msgid "Shipping"
+msgstr ""
+
+msgid "ISDOC Invoices"
+msgstr ""
+
+msgid "Unauthorized access."
+msgstr ""
+
+msgid "Settings saved and Polar.sh Pro license verified."
+msgstr ""
+
+msgid "Settings saved. License key could not be verified as active; Free tier remains active."
+msgstr ""
+
+msgid "Supplier settings saved locally. Zero external connections active."
+msgstr ""
+
+msgid "Download ISDOC XML"
+msgstr ""
+
+msgid "ISDOC 6.0.2 E-Invoice"
+msgstr ""
+
+msgid "Export this order as a valid Czech ISDOC 6.0.2 XML invoice."
+msgstr ""
+
+msgid "WooCommerce order not found."
+msgstr ""
+
+msgid "ISDOC WooCommerce — Czech ISDOC 6.0.2 Invoicing"
+msgstr ""
+
+msgid "Configure your supplier details for valid Czech ISDOC 6.0.2 XML exports. Use the \"Download ISDOC XML\" action inside any WooCommerce order."
+msgstr ""
+
+msgid "Company / Supplier Name"
+msgstr ""
+
+msgid "IČO (Company ID)"
+msgstr ""
+
+msgid "DIČ (VAT ID)"
+msgstr ""
+
+msgid "Leave blank if you are not a VAT payer (neplátce DPH)."
+msgstr ""
+
+msgid "Street & Number"
+msgstr ""
+
+msgid "City"
+msgstr ""
+
+msgid "ZIP / Postal Code"
+msgstr ""
+
+msgid "Country Code (ISO 3166-1)"
+msgstr ""
+
+msgid "Bank IBAN"
+msgstr ""
+
+msgid "Bank Account Number"
+msgstr ""
+
+msgid "Bank Code"
+msgstr ""
+
+msgid "SWIFT / BIC"
+msgstr ""
+
+msgid "Optional Pro License (Polar.sh)"
+msgstr ""
+
+msgid "Polar.sh Pro License Key"
+msgstr ""
+
+msgid "Explicit Opt-In Notice: Saving a license key sends only the license key and plugin organization ID to https://api.polar.sh (cached for 24 hours). Leave blank to stay 100% offline on the Free tier."
+msgstr ""
+
+msgid "Active Plan:"
+msgstr ""
+
+msgid "Save ISDOC Settings"
+msgstr ""
+
+msgid "Pro Roadmap Features ($19/mo via Polar.sh)"
+msgstr ""
+
+msgid "Batch ZIP export for Czech accountants (Pohoda / Money S3 / Abra Flexi)"
+msgstr ""
+
+msgid "Unlocked"
+msgstr ""
+
+msgid "Pro"
+msgstr ""
+
+msgid "Credit Notes (Opravný daňový doklad / Dobropis, DocumentType=2)"
+msgstr ""
+
+msgid "ARES IČO autofill lookup helper for B2B checkout"
+msgstr ""
