@@ -20,7 +20,7 @@
 - **WooCommerce HPOS Ready:** Declares `custom_order_tables` compatibility and supports both HPOS and legacy `shop_order`.
 - **1-Click Export:** Adds **Download ISDOC XML** to order actions, order list rows, and the order sidebar (`invoice-<id>.isdoc` with `X-Content-Type-Options: nosniff`).
 - **Complete ISDOC 6.0.2 Structure:** `DocumentType=1`, `UUID`, `ID`, `IssueDate`, `TaxPointDate`, `LocalCurrencyCode="CZK"`, `AccountingSupplierParty` (IČO / DIČ), `AccountingCustomerParty`, `InvoiceLines` with VAT math, `TaxTotal`, `LegalMonetaryTotal`, and `PaymentMeans` (IBAN / Variable Symbol).
-- **Optional Pro ($19/mo via Polar.sh):** Opt-in server-side license check (24h transient cache) gating batch accountant ZIP exports, Credit Notes (`dobropis`, `DocumentType=2`), and ARES IČO lookup.
+- **Optional Pro ($19/mo via Polar.sh):** Opt-in server-side license check (24h transient cache) gating batch accountant ZIP exports, Credit Notes (`dobropis`, `DocumentType=2`), and ARES IČO lookup — [Subscribe via Polar.sh](https://buy.polar.sh/polar_cl_DMuBd0hJovhxPgvdiZMBr8VhoJXw7IFzs0yVG20OPXK?ref=gh) (`ISDOC-PRO-*`, 1 store).
 
 ---
 
@@ -31,7 +31,7 @@ Plugin **ISDOC WooCommerce** generuje validní elektronické daňové doklady ve
 - **Základní verze zdarma ($0):** Funguje 100% lokálně na vašem serveru bez odesílání dat třetím stranám.
 - **Okamžitý export XML:** Tlačítko **Download ISDOC XML** v detailu i přehledu objednávek stáhne soubor `invoice-<id>.isdoc` připravený pro import do **Pohoda, Money S3, ABRA Flexi, iDoklad** a dalších účetních programů.
 - **Podpora české legislativy:** IČO, DIČ (nebo neplátce DPH), DUZP (`TaxPointDate`), rozpis sazeb DPH (`TaxTotal`), IBAN a variabilní symbol z čísla objednávky.
-- **Volitelná verze Pro ($19/měs. přes Polar.sh):** Hromadný ZIP export pro účetní, opravné daňové doklady / dobropisy (`DocumentType=2`) a ARES vyhledávání podle IČO.
+- **Volitelná verze Pro ($19/měs. přes Polar.sh):** Hromadný ZIP export pro účetní, opravné daňové doklady / dobropisy (`DocumentType=2`) a ARES vyhledávání podle IČO — [Objednat Pro přes Polar.sh](https://buy.polar.sh/polar_cl_DMuBd0hJovhxPgvdiZMBr8VhoJXw7IFzs0yVG20OPXK?ref=gh) (`ISDOC-PRO-*`, 1 e-shop).
 
 ---
 
